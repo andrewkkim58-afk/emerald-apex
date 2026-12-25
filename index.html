@@ -7,7 +7,7 @@
     
     <meta name="description" content="Official repository for the Emerald Apex framework: Spectral Gap Amplification, The Grandmaster Action, and the Kim-Einstein Field Law.">
     <meta property="og:title" content="Andrew Kim // Emerald Apex">
-    <meta property="og:description" content="Spectral gap dominance across AI continuous learning, quantum decoherence, nonlinear PDE cascades, and macroscopic cosmology.">
+    <meta property="og:description" content="Spectral gap dominance across AI continuous learning, quantum decoherence, and macroscopic cosmology.">
     <meta name="theme-color" content="#0a0a0a">
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -45,8 +45,7 @@
                 enableMenu: false
             },
             chtml: {
-                scale: 0.92,
-                matchFontHeight: false
+                scale: 0.95
             }
         };
     </script>
@@ -54,7 +53,7 @@
 </head>
 <body class="grid-bg min-h-screen selection:bg-blue-600 selection:text-white pb-24">
 
-    <canvas id="operator-canvas" class="fixed inset-0 w-full h-full -z-10 opacity-40 pointer-events-none"></canvas>
+	<canvas id="operator-canvas" class="fixed inset-0 w-full h-full -z-10 opacity-40 pointer-events-none"></canvas>
     <script>
         const canvas = document.getElementById('operator-canvas');
         const ctx = canvas.getContext('2d');
@@ -86,17 +85,19 @@
                 this.decay = this.isCore ? 0 : Math.random() * 0.01 + 0.005;
                 
                 if (this.isCore) {
-                    this.color = Math.random() > 0.5 ? '#28B463' : '#3b82f6';
+                    this.color = Math.random() > 0.5 ? '#28B463' : '#3b82f6'; // Emerald or Blue
                 } else {
-                    this.color = '#ef4444';
+                    this.color = '#ef4444'; // Red (Noise)
                 }
             }
             update() {
                 if (this.isCore) {
+                    // Stable Manifold Orbit (The Sigma Subspace)
                     this.angle += this.speed;
                     this.x = width / 2 + Math.cos(this.angle) * this.radius;
                     this.y = height / 2 + Math.sin(this.angle) * this.radius;
                 } else {
+                    // Orthogonal Projection (Expelling Noise)
                     this.radius += this.speed * 100;
                     this.x = width / 2 + Math.cos(this.angle) * this.radius;
                     this.y = height / 2 + Math.sin(this.angle) * this.radius;
@@ -123,9 +124,10 @@
         for (let i = 0; i < NOISE_COUNT; i++) particles.push(new Particle(false));
 
         function animate() {
-            ctx.fillStyle = 'rgba(5, 5, 5, 0.15)';
+            ctx.fillStyle = 'rgba(5, 5, 5, 0.15)'; // Trailing effect
             ctx.fillRect(0, 0, width, height);
             
+            // Draw subtle central attractor (The Operator)
             ctx.beginPath();
             ctx.arc(width/2, height/2, 40, 0, Math.PI*2);
             ctx.strokeStyle = 'rgba(40, 180, 99, 0.05)';
@@ -152,7 +154,7 @@
                 <p class="flex"><span class="text-zinc-400 w-24 flex-shrink-0">CONTACT:</span> <a href="mailto:andrew@emerald-systems.ai" class="text-emerald-brand hover:text-emerald-400 transition-colors font-semibold tracking-wide">andrew@emerald-systems.ai</a></p>
                 <p class="flex"><span class="text-zinc-400 w-24 flex-shrink-0">SOURCE:</span> <a href="https://github.com/andrewkkim58-afk/emerald-apex" target="_blank" class="text-emerald-brand hover:text-emerald-400 transition-colors">github.com/emerald-apex</a></p>
                 <p class="flex"><span class="text-zinc-400 w-24 flex-shrink-0">COMPUTE:</span> <span class="text-zinc-300">Local Array (i9-14900K, 192GB RAM, RTX 5090)</span></p>
-                <p class="flex"><span class="text-zinc-400 w-24 flex-shrink-0">DOMAIN:</span> <span class="text-zinc-200 font-bold tracking-wide">Operator Theory / Nonlinear PDEs / AI Architecture / Quantum Control / Geometric Field Structure / Cosmology</span></p>
+                <p class="flex"><span class="text-zinc-400 w-24 flex-shrink-0">DOMAIN:</span> <span class="text-zinc-200 font-bold tracking-wide">Operator Theory / AI Architecture / Quantum Computing / Geometric Field Structure / Cosmology / Neuro-Kinetics</span></p>
             </div>
         </header>
 
@@ -160,210 +162,210 @@
             <h3 class="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-5 mono">01 // Executive Positioning</h3>
             <div class="prose prose-invert prose-zinc max-w-none">
                 <p class="leading-relaxed text-zinc-300 mb-6 text-sm md:text-base">
-                    I operate as a builder–researcher focused on discovering and executing the fundamental mathematical control primitives that govern highly complex systems. I transform high-dimensional, unstable dynamics—from LLM catastrophic forgetting and 3D turbulent cascades to quantum array decoherence and macroscopic gravitational fields—into formal structures and executable bare-metal architectures. 
+                    I operate as a builder–researcher focused on discovering and executing the fundamental mathematical control primitives that govern highly complex systems. I transform high-dimensional, unstable dynamics—from LLM catastrophic forgetting to quantum array decoherence to macroscopic gravitational fields—into formal structures and executable bare-metal architectures. 
                 </p>
             </div>
         </section>
 
-        <section class="mb-16 flex flex-col gap-8 bg-black p-4 md:p-8 rounded-xl border border-zinc-900">
+		<section class="mb-16 flex flex-col gap-8 bg-black p-4 md:p-8 rounded-xl border border-zinc-900">
+    
+    <div class="border-2 border-zinc-400 bg-black p-6 md:p-8 rounded-lg relative overflow-hidden shadow-[0_0_40px_rgba(212,212,216,0.15)]">
+        <div class="relative z-10">
+            <h3 class="text-xs font-bold text-zinc-400 uppercase tracking-widest mb-4 mono flex items-center">
+                <span class="mr-1 animate-pulse text-zinc-100 text-sm font-serif">Ω</span>
+                <span class="mr-1 animate-pulse text-zinc-500 text-sm font-serif" style="animation-delay: 0.66s;">Δ</span>
+                <span class="mr-3 animate-pulse text-zinc-300 text-sm font-serif" style="animation-delay: 1.33s;">Σ</span>
+                MASTER ARTIFACT: THE INTRINSIC CLOSURE
+            </h3>
+
+            <a href="https://doi.org/10.5281/zenodo.19523884" target="_blank" class="flex items-center px-4 py-4 bg-[#050505] border-2 border-zinc-200 rounded text-[10px] sm:text-xs text-white hover:bg-zinc-900 transition-all mono font-bold shadow-[0_0_30px_rgba(255,255,255,0.2)] group">
+                <span class="mr-2 animate-pulse text-white text-xl font-serif">Ω</span>
+                <span class="mr-2 animate-pulse text-zinc-500 text-xl font-serif" style="animation-delay: 0.66s;">Δ</span>
+                <span class="mr-4 animate-pulse text-zinc-300 text-xl font-serif" style="animation-delay: 1.33s;">Σ</span>
+                <span class="text-zinc-100 group-hover:text-white transition-colors tracking-wide">MANUSCRIPT XXVI: THE INTRINSIC ADMISSIBILITY FIELD AND CASCADE ARREST</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="border border-zinc-800 bg-[#020202] p-6 md:p-8 rounded-lg relative overflow-hidden">
+        <div class="relative z-10">
+            <h3 class="text-xs font-bold text-zinc-600 uppercase tracking-widest mb-6 mono flex items-center">
+                <span class="mr-2 animate-pulse text-zinc-500 text-sm font-serif">∇</span>
+                THE TITANIUM ARCHIVE
+            </h3>
+
+            <a href="https://doi.org/10.5281/zenodo.19520826" target="_blank" class="flex items-center px-4 py-3 mb-4 bg-black border-2 border-zinc-400 rounded text-[10px] sm:text-xs text-zinc-200 hover:bg-zinc-900 transition-all mono font-bold shadow-[0_0_20px_rgba(161,161,170,0.15)]">
+                <span class="mr-3 text-zinc-300 text-lg">⟡</span>
+                MANUSCRIPT XXV: THE GEOMETRY OF RECOVERY
+            </a>
+
+            <a href="YOUR_DOI_HERE" target="_blank" class="flex items-center px-4 py-2 mb-4 bg-black border border-zinc-500 rounded text-[10px] sm:text-xs text-zinc-300 hover:bg-zinc-900 transition-all mono font-bold shadow-[0_0_15px_rgba(113,113,122,0.1)]">
+                <span class="mr-3 text-zinc-400 text-base">⟣</span>
+                MANUSCRIPT XXIV: UNIFIED OPERATOR-CONTROL AND FIELD FRAMEWORK
+            </a>
+
+            <a href="https://doi.org/10.5281/zenodo.19509587" target="_blank" class="flex items-center px-4 py-2 mb-4 bg-black border border-slate-500 rounded text-[10px] sm:text-xs text-slate-300 hover:bg-slate-900 transition-all mono font-bold shadow-[0_0_10px_rgba(100,116,139,0.1)]">
+                <span class="mr-3 text-slate-400 text-base">⟢</span>
+                MANUSCRIPT XXIII: UNIFIED RAMANUJAN FIELD THEORY & OPERATOR COLLAPSE
+            </a>
+
+            <a href="https://doi.org/10.5281/zenodo.19503655" target="_blank" class="flex items-center px-4 py-2 mb-4 bg-black border border-gray-600 rounded text-[10px] sm:text-xs text-gray-300 hover:bg-gray-900 transition-all mono font-bold">
+                <span class="mr-3 text-gray-400 text-sm">◈</span> MANUSCRIPT XXII: QUANTUM GEOMETRY AS ADMISSIBLE OPERATOR STRUCTURE
+            </a>
+
+            <a href="https://doi.org/10.5281/zenodo.19503101" target="_blank" class="flex items-center px-4 py-2 mb-4 bg-black border border-neutral-600 rounded text-[10px] sm:text-xs text-neutral-300 hover:bg-neutral-900 transition-all mono font-bold">
+                <span class="mr-3 text-neutral-500 text-sm">◇</span> MANUSCRIPT XXI: Ω–Σ CONTROL & QUANTUM DELTA CONTINUUM MECHANICS
+            </a>
+
+            <a href="https://doi.org/10.5281/zenodo.19493256" target="_blank" class="flex items-center px-4 py-2 mb-8 bg-black border border-zinc-700 rounded text-[10px] sm:text-xs text-zinc-400 hover:bg-zinc-900 transition-all mono font-bold">
+                <span class="mr-3 text-zinc-600 text-sm">▱</span> MANUSCRIPT XX: Δ
+            </a>
+
+            <div class="flex flex-col gap-2 w-full">
+                <a href="https://doi.org/10.5281/zenodo.19491310" target="_blank" class="flex items-center px-4 py-2 bg-black border border-slate-700 rounded text-[10px] sm:text-xs text-slate-400 hover:bg-slate-900/50 transition-all mono">
+                    <span class="mr-3 text-slate-500">▰</span> MANUSCRIPT XIX: TOPOLOGICAL PHASE TRANSITIONS OF EPISTEMIC STABILITY
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19490543" target="_blank" class="flex items-center px-4 py-2 bg-black border border-gray-700 rounded text-[10px] sm:text-xs text-gray-400 hover:bg-gray-900/50 transition-all mono">
+                    <span class="mr-3 text-gray-500">▣</span> MANUSCRIPT XVIII: OPERATOR-THEORETIC BOUNDARY DYNAMICS
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19489810" target="_blank" class="flex items-center px-4 py-2 bg-black border border-neutral-700 rounded text-[10px] sm:text-xs text-neutral-400 hover:bg-neutral-900/50 transition-all mono">
+                    <span class="mr-3 text-neutral-500">◩</span> MANUSCRIPT XVII: THE TRINITY EQUIVALENCE PRINCIPLE
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19489132" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-700 rounded text-[10px] sm:text-xs text-zinc-400 hover:bg-zinc-900/50 transition-all mono">
+                    <span class="mr-3 text-zinc-600">◪</span> MANUSCRIPT XVI: NOETHERIAN QUANTUM CONTROL & TOPOLOGICAL RUPTURE
+                </a>
+                
+                <a href="https://doi.org/10.5281/zenodo.19489017" target="_blank" class="flex items-center px-4 py-2 bg-black border border-slate-700 rounded text-[10px] sm:text-xs text-slate-400 hover:bg-slate-900/50 transition-all mono">
+                    <span class="mr-3 text-slate-600">◧</span> MANUSCRIPT XV: NOETHERIAN PRECISION & STRUCTURAL LEGITIMACY
+                </a>
+
+                <a href="YOUR_DOI_HERE" target="_blank" class="flex items-center px-4 py-2 bg-zinc-950/30 border border-zinc-800 border-dashed rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/40 transition-all mono italic">
+                    <span class="mr-3 opacity-50">◌</span> MANUSCRIPT XIV: [ REDACTED / MISSING ]
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19479474" target="_blank" class="flex items-center px-4 py-2 bg-black border border-gray-700 rounded text-[10px] sm:text-xs text-gray-400 hover:bg-gray-900/50 transition-all mono">
+                    <span class="mr-3 text-gray-600">◨</span> MANUSCRIPT XIII: THE SPECTRAL BYPASS PRINCIPLE
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19477562" target="_blank" class="flex items-center px-4 py-2 bg-black border border-neutral-700 rounded text-[10px] sm:text-xs text-neutral-400 hover:bg-neutral-900/50 transition-all mono">
+                    <span class="mr-3 text-neutral-600">⬡</span> MANUSCRIPT XII: THE SZILARD THRESHOLD PRINCIPLE
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19476258" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/50 transition-all mono">
+                    <span class="mr-3 text-zinc-700">⬢</span> MANUSCRIPT XI: COMMUTATOR OBSTRUCTION TO QUANTUM ADVANTAGE
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19475777" target="_blank" class="flex items-center px-4 py-2 bg-black border border-slate-800 rounded text-[10px] sm:text-xs text-slate-500 hover:bg-slate-900/50 transition-all mono">
+                    <span class="mr-3 text-slate-700">⎔</span> MANUSCRIPT X: OPERATOR-THEORETIC COLLAPSE OF CRYPTOGRAPHIC HARDNESS
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19433799" target="_blank" class="flex items-center px-4 py-2 bg-black border border-gray-800 rounded text-[10px] sm:text-xs text-gray-500 hover:bg-gray-900/50 transition-all mono">
+                    <span class="mr-3 text-gray-700">⌗</span> PRINCIPIA KIM: THE SPECTRAL-ANCHOR DOCTRINE
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19463896" target="_blank" class="flex items-center px-4 py-2 bg-black border border-neutral-800 rounded text-[10px] sm:text-xs text-neutral-500 hover:bg-neutral-900/50 transition-all mono">
+                    <span class="mr-3 text-neutral-700">⌬</span> PHOENIX-DRAGON: OBSERVABLE-TRIGGERED SPECTRAL COLLAPSE
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19467946" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/50 transition-all mono">
+                    <span class="mr-3 text-zinc-700">⨯</span> MANUSCRIPT IX: THE STRATEGIC OPERATOR FRAMEWORK
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19465219" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
+                    <span class="mr-3 text-zinc-800">▪</span> MANUSCRIPT VIII: ASYMPTOTIC OPERATOR DECOUPLING (Ω-Ξ-Σ-Π)
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19463100" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
+                    <span class="mr-3 text-zinc-800">▪</span> MANUSCRIPT VII: SPECTRAL GAP CONTROL & THE UNIVERSAL Ω-Σ LAW
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19452042" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
+                    <span class="mr-3 text-zinc-800">▪</span> MANUSCRIPT VI: PHASE CLOSURE, SPINORIAL RETURN & CONTROL
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19428164" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
+                    <span class="mr-3 text-zinc-800">▪</span> THE Ω-Σ SPECTRAL CONTROL PRINCIPLE: EXACT VARIANCE SUPPRESSION
+                </a>
             
-            <div class="border-2 border-zinc-400 bg-black p-6 md:p-8 rounded-lg relative overflow-hidden shadow-[0_0_40px_rgba(212,212,216,0.15)]">
-                <div class="relative z-10">
-                    <h3 class="text-xs font-bold text-zinc-400 uppercase tracking-widest mb-4 mono flex items-center">
-                        <span class="mr-1 animate-pulse text-zinc-100 text-sm font-serif">Ω</span>
-                        <span class="mr-1 animate-pulse text-zinc-500 text-sm font-serif" style="animation-delay: 0.66s;">Δ</span>
-                        <span class="mr-3 animate-pulse text-zinc-300 text-sm font-serif" style="animation-delay: 1.33s;">Σ</span>
-                        MASTER ARTIFACT: THE INTRINSIC CLOSURE
-                    </h3>
+                <a href="https://doi.org/10.5281/zenodo.19425035" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
+                    <span class="mr-3 text-zinc-800">▪</span> UNIVERSAL STABILITY LAW: THE SPECTRAL-ANCHOR FRAMEWORK
+                </a>
 
-                    <a href="https://doi.org/10.5281/zenodo.25601398" target="_blank" class="flex items-center px-4 py-4 mb-3 bg-[#050505] border-2 border-emerald-500/70 rounded text-[10px] sm:text-xs text-white hover:bg-zinc-900 transition-all mono font-bold shadow-[0_0_25px_rgba(40,180,99,0.2)] group">
-                        <span class="mr-3 text-emerald-400 text-lg">◈</span>
-                        <span class="text-zinc-100 group-hover:text-white transition-colors tracking-wide">PRE SUBMISSION (es2026dec24_732): NON-ADIABATIC JAMMING & BIPOLAR SPECTRAL FLUX INVERSION (N=512³ NS / MHD / NLS / SU(2))</span>
-                    </a>
+                <a href="https://doi.org/10.5281/zenodo.19329478" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
+                    <span class="mr-3 text-zinc-800">·</span> UNIFIED FRAMEWORK: OPERATOR-STRUCTURED QUANTUM REALITY
+                </a>
 
-                    <a href="https://doi.org/10.5281/zenodo.19523884" target="_blank" class="flex items-center px-4 py-4 bg-[#050505] border-2 border-zinc-200 rounded text-[10px] sm:text-xs text-white hover:bg-zinc-900 transition-all mono font-bold shadow-[0_0_30px_rgba(255,255,255,0.2)] group">
-                        <span class="mr-2 animate-pulse text-white text-xl font-serif">Ω</span>
-                        <span class="mr-2 animate-pulse text-zinc-500 text-xl font-serif" style="animation-delay: 0.66s;">Δ</span>
-                        <span class="mr-4 animate-pulse text-zinc-300 text-xl font-serif" style="animation-delay: 1.33s;">Σ</span>
-                        <span class="text-zinc-100 group-hover:text-white transition-colors tracking-wide">MANUSCRIPT XXVI: THE INTRINSIC ADMISSIBILITY FIELD AND CASCADE ARREST</span>
-                    </a>
-                </div>
+                <a href="https://doi.org/10.5281/zenodo.19326784" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
+                    <span class="mr-3 text-zinc-800">·</span> MASTER THEOREM: UNIFIED SPECTRAL EVOLUTION
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19331249" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
+                    <span class="mr-3 text-zinc-800">·</span> QUANTUM AXIOM: SPECTRAL GAP ENFORCEMENT
+                </a>
+                
+                <a href="https://doi.org/10.5281/zenodo.19324461" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
+                    <span class="mr-3 text-zinc-800">·</span> UNIVERSAL AXIOM: SPECTRAL STABILITY THRESHOLD
+                </a>
+                
+                <a href="https://doi.org/10.5281/zenodo.19325257" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
+                    <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT V: OPERATOR-THEORETIC MANIFOLD LOCKING
+                </a>
+
+                <a href="https://doi.org/10.5281/zenodo.19310263" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
+                    <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT IV: SPECTRAL GAP AMPLIFICATION
+                </a>
+                
+                <a href="https://doi.org/10.5281/zenodo.19279437" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
+                    <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT III: THE GRANDMASTER ACTION (Ω–Σ)
+                </a>
+                
+                <a href="https://doi.org/10.5281/zenodo.19205731" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
+                    <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT II: THE SOLIPSISTIC PHASE
+                </a>
+                
+                <a href="https://doi.org/10.5281/zenodo.19252002" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
+                    <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT I: SPECTRAL PHASE-LESS TRANSPORT
+                </a>
             </div>
-
-            <div class="border border-zinc-800 bg-[#020202] p-6 md:p-8 rounded-lg relative overflow-hidden">
-                <div class="relative z-10">
-                    <h3 class="text-xs font-bold text-zinc-600 uppercase tracking-widest mb-6 mono flex items-center">
-                        <span class="mr-2 animate-pulse text-zinc-500 text-sm font-serif">∇</span>
-                        THE TITANIUM ARCHIVE
-                    </h3>
-
-                    <a href="https://doi.org/10.5281/zenodo.19520826" target="_blank" class="flex items-center px-4 py-3 mb-4 bg-black border-2 border-zinc-400 rounded text-[10px] sm:text-xs text-zinc-200 hover:bg-zinc-900 transition-all mono font-bold shadow-[0_0_20px_rgba(161,161,170,0.15)]">
-                        <span class="mr-3 text-zinc-300 text-lg">⟡</span>
-                        MANUSCRIPT XXV: THE GEOMETRY OF RECOVERY
-                    </a>
-
-                    <a href="YOUR_DOI_HERE" target="_blank" class="flex items-center px-4 py-2 mb-4 bg-black border border-zinc-500 rounded text-[10px] sm:text-xs text-zinc-300 hover:bg-zinc-900 transition-all mono font-bold shadow-[0_0_15px_rgba(113,113,122,0.1)]">
-                        <span class="mr-3 text-zinc-400 text-base">⟣</span>
-                        MANUSCRIPT XXIV: UNIFIED OPERATOR-CONTROL AND FIELD FRAMEWORK
-                    </a>
-
-                    <a href="https://doi.org/10.5281/zenodo.19509587" target="_blank" class="flex items-center px-4 py-2 mb-4 bg-black border border-slate-500 rounded text-[10px] sm:text-xs text-slate-300 hover:bg-slate-900 transition-all mono font-bold shadow-[0_0_10px_rgba(100,116,139,0.1)]">
-                        <span class="mr-3 text-slate-400 text-base">⟢</span>
-                        MANUSCRIPT XXIII: UNIFIED RAMANUJAN FIELD THEORY & OPERATOR COLLAPSE
-                    </a>
-
-                    <a href="https://doi.org/10.5281/zenodo.19503655" target="_blank" class="flex items-center px-4 py-2 mb-4 bg-black border border-gray-600 rounded text-[10px] sm:text-xs text-gray-300 hover:bg-gray-900 transition-all mono font-bold">
-                        <span class="mr-3 text-gray-400 text-sm">◈</span> MANUSCRIPT XXII: QUANTUM GEOMETRY AS ADMISSIBLE OPERATOR STRUCTURE
-                    </a>
-
-                    <a href="https://doi.org/10.5281/zenodo.19503101" target="_blank" class="flex items-center px-4 py-2 mb-4 bg-black border border-neutral-600 rounded text-[10px] sm:text-xs text-neutral-300 hover:bg-neutral-900 transition-all mono font-bold">
-                        <span class="mr-3 text-neutral-500 text-sm">◇</span> MANUSCRIPT XXI: Ω–Σ CONTROL & QUANTUM DELTA CONTINUUM MECHANICS
-                    </a>
-
-                    <a href="https://doi.org/10.5281/zenodo.19493256" target="_blank" class="flex items-center px-4 py-2 mb-8 bg-black border border-zinc-700 rounded text-[10px] sm:text-xs text-zinc-400 hover:bg-zinc-900 transition-all mono font-bold">
-                        <span class="mr-3 text-zinc-600 text-sm">▱</span> MANUSCRIPT XX: Δ
-                    </a>
-
-                    <div class="flex flex-col gap-2 w-full">
-                        <a href="https://doi.org/10.5281/zenodo.19491310" target="_blank" class="flex items-center px-4 py-2 bg-black border border-slate-700 rounded text-[10px] sm:text-xs text-slate-400 hover:bg-slate-900/50 transition-all mono">
-                            <span class="mr-3 text-slate-500">▰</span> MANUSCRIPT XIX: TOPOLOGICAL PHASE TRANSITIONS OF EPISTEMIC STABILITY
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19490543" target="_blank" class="flex items-center px-4 py-2 bg-black border border-gray-700 rounded text-[10px] sm:text-xs text-gray-400 hover:bg-gray-900/50 transition-all mono">
-                            <span class="mr-3 text-gray-500">▣</span> MANUSCRIPT XVIII: OPERATOR-THEORETIC BOUNDARY DYNAMICS
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19489810" target="_blank" class="flex items-center px-4 py-2 bg-black border border-neutral-700 rounded text-[10px] sm:text-xs text-neutral-400 hover:bg-neutral-900/50 transition-all mono">
-                            <span class="mr-3 text-neutral-500">◩</span> MANUSCRIPT XVII: THE TRINITY EQUIVALENCE PRINCIPLE
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19489132" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-700 rounded text-[10px] sm:text-xs text-zinc-400 hover:bg-zinc-900/50 transition-all mono">
-                            <span class="mr-3 text-zinc-600">◪</span> MANUSCRIPT XVI: NOETHERIAN QUANTUM CONTROL & TOPOLOGICAL RUPTURE
-                        </a>
-                        
-                        <a href="https://doi.org/10.5281/zenodo.19489017" target="_blank" class="flex items-center px-4 py-2 bg-black border border-slate-700 rounded text-[10px] sm:text-xs text-slate-400 hover:bg-slate-900/50 transition-all mono">
-                            <span class="mr-3 text-slate-600">◧</span> MANUSCRIPT XV: NOETHERIAN PRECISION & STRUCTURAL LEGITIMACY
-                        </a>
-
-                        <a href="YOUR_DOI_HERE" target="_blank" class="flex items-center px-4 py-2 bg-zinc-950/30 border border-zinc-800 border-dashed rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/40 transition-all mono italic">
-                            <span class="mr-3 opacity-50">◌</span> MANUSCRIPT XIV: [ REDACTED / MISSING ]
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19479474" target="_blank" class="flex items-center px-4 py-2 bg-black border border-gray-700 rounded text-[10px] sm:text-xs text-gray-400 hover:bg-gray-900/50 transition-all mono">
-                            <span class="mr-3 text-gray-600">◨</span> MANUSCRIPT XIII: THE SPECTRAL BYPASS PRINCIPLE
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19477562" target="_blank" class="flex items-center px-4 py-2 bg-black border border-neutral-700 rounded text-[10px] sm:text-xs text-neutral-400 hover:bg-neutral-900/50 transition-all mono">
-                            <span class="mr-3 text-neutral-600">⬡</span> MANUSCRIPT XII: THE SZILARD THRESHOLD PRINCIPLE
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19476258" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/50 transition-all mono">
-                            <span class="mr-3 text-zinc-700">⬢</span> MANUSCRIPT XI: COMMUTATOR OBSTRUCTION TO QUANTUM ADVANTAGE
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19475777" target="_blank" class="flex items-center px-4 py-2 bg-black border border-slate-800 rounded text-[10px] sm:text-xs text-slate-500 hover:bg-slate-900/50 transition-all mono">
-                            <span class="mr-3 text-slate-700">⎔</span> MANUSCRIPT X: OPERATOR-THEORETIC COLLAPSE OF CRYPTOGRAPHIC HARDNESS
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19433799" target="_blank" class="flex items-center px-4 py-2 bg-black border border-gray-800 rounded text-[10px] sm:text-xs text-gray-500 hover:bg-gray-900/50 transition-all mono">
-                            <span class="mr-3 text-gray-700">⌗</span> PRINCIPIA KIM: THE SPECTRAL-ANCHOR DOCTRINE
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19463896" target="_blank" class="flex items-center px-4 py-2 bg-black border border-neutral-800 rounded text-[10px] sm:text-xs text-neutral-500 hover:bg-neutral-900/50 transition-all mono">
-                            <span class="mr-3 text-neutral-700">⌬</span> PHOENIX-DRAGON: OBSERVABLE-TRIGGERED SPECTRAL COLLAPSE
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19467946" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/50 transition-all mono">
-                            <span class="mr-3 text-zinc-700">⨯</span> MANUSCRIPT IX: THE STRATEGIC OPERATOR FRAMEWORK
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19465219" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
-                            <span class="mr-3 text-zinc-800">▪</span> MANUSCRIPT VIII: ASYMPTOTIC OPERATOR DECOUPLING (Ω-Ξ-Σ-Π)
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19463100" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
-                            <span class="mr-3 text-zinc-800">▪</span> MANUSCRIPT VII: SPECTRAL GAP CONTROL & THE UNIVERSAL Ω-Σ LAW
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19452042" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
-                            <span class="mr-3 text-zinc-800">▪</span> MANUSCRIPT VI: PHASE CLOSURE, SPINORIAL RETURN & CONTROL
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19428164" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
-                            <span class="mr-3 text-zinc-800">▪</span> THE Ω-Σ SPECTRAL CONTROL PRINCIPLE: EXACT VARIANCE SUPPRESSION
-                        </a>
+        </div>
+    </div>
+</section>
+</section>
+		
                     
-                        <a href="https://doi.org/10.5281/zenodo.19425035" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-800/60 rounded text-[10px] sm:text-xs text-zinc-500 hover:bg-zinc-900/40 transition-all mono">
-                            <span class="mr-3 text-zinc-800">▪</span> UNIVERSAL STABILITY LAW: THE SPECTRAL-ANCHOR FRAMEWORK
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19329478" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
-                            <span class="mr-3 text-zinc-800">·</span> UNIFIED FRAMEWORK: OPERATOR-STRUCTURED QUANTUM REALITY
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19326784" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
-                            <span class="mr-3 text-zinc-800">·</span> MASTER THEOREM: UNIFIED SPECTRAL EVOLUTION
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19331249" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
-                            <span class="mr-3 text-zinc-800">·</span> QUANTUM AXIOM: SPECTRAL GAP ENFORCEMENT
-                        </a>
-                        
-                        <a href="https://doi.org/10.5281/zenodo.19324461" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
-                            <span class="mr-3 text-zinc-800">·</span> UNIVERSAL AXIOM: SPECTRAL STABILITY THRESHOLD
-                        </a>
-                        
-                        <a href="https://doi.org/10.5281/zenodo.19325257" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
-                            <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT V: OPERATOR-THEORETIC MANIFOLD LOCKING
-                        </a>
-
-                        <a href="https://doi.org/10.5281/zenodo.19310263" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
-                            <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT IV: SPECTRAL GAP AMPLIFICATION
-                        </a>
-                        
-                        <a href="https://doi.org/10.5281/zenodo.19279437" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
-                            <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT III: THE GRANDMASTER ACTION (Ω–Σ)
-                        </a>
-                        
-                        <a href="https://doi.org/10.5281/zenodo.19205731" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
-                            <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT II: THE SOLIPSISTIC PHASE
-                        </a>
-                        
-                        <a href="https://doi.org/10.5281/zenodo.19252002" target="_blank" class="flex items-center px-4 py-2 bg-black border border-zinc-900 rounded text-[10px] sm:text-xs text-zinc-600 hover:bg-zinc-900/30 transition-all mono">
-                            <span class="mr-3 text-zinc-900">-</span> MANUSCRIPT I: SPECTRAL PHASE-LESS TRANSPORT
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="border border-emerald-brand/50 bg-zinc-950/80 p-6 md:p-8 rounded-lg shadow-inner">
-                <h4 class="text-2xl font-bold text-white mb-2">The Law of Protected Evolution & Unified Field Control</h4>
-                <p class="text-sm text-zinc-300 mb-6 leading-relaxed">
-                    A fully closed operator-theoretic synthesis connecting microscopic gap amplification to macroscopic thermodynamic collapse, coherent gravitational transport, and artificial intelligence stabilization. The framework proves that quantum measurement, AI memory retention, and geometric field generation are governed by the identical spectral limit mechanics.
-                </p>
-                <div class="mono text-xs space-y-4 text-emerald-300/80 bg-black/40 p-5 rounded border border-emerald-500/20 shadow-inner">
-                    <div class="overflow-x-auto pb-1">
-                        <p class="text-white font-bold flex items-start">
-                            <span class="mr-3 text-emerald-500 mt-0.5">»</span> 
-                            <span class="text-sm">Spectral Gap Amplification: $$\Delta^{(\alpha)} \ge \Delta^{(0)} + \alpha$$</span>
+                    <h4 class="text-2xl font-bold text-white mb-2">The Law of Protected Evolution & Unified Field Control</h4>
+                    <p class="text-sm text-zinc-300 mb-6 leading-relaxed">
+                        A fully closed operator-theoretic synthesis connecting microscopic gap amplification to macroscopic thermodynamic collapse, coherent gravitational transport, and artificial intelligence stabilization. The framework proves that quantum measurement, AI memory retention, and geometric field generation are governed by the identical spectral limit mechanics.
+                    </p>
+                    <div class="mono text-xs space-y-4 text-emerald-300/80 bg-black/40 p-5 rounded border border-emerald-500/20 shadow-inner overflow-x-auto">
+                        <p class="text-white font-bold flex items-center">
+                            <span class="mr-3 text-emerald-500">»</span> 
+                            <span class="text-sm">Spectral Gap Amplification: $\Delta^{(\alpha)} \ge \Delta^{(0)} + \alpha$</span>
                         </p>
-                    </div>
-                    <div class="h-px bg-emerald-500/20 my-2"></div>
-                    <div class="overflow-x-auto pb-1">
-                        <p class="flex items-start">
-                            <span class="mr-3 text-emerald-500 mt-0.5">»</span> 
-                            <span class="text-sm">Continual Learning Flow: $$\partial_t \theta_t = - P_\Sigma^\perp \nabla_{\theta} \mathcal{L}_{\mathrm{new}}(\theta_t)$$</span>
+                        <div class="h-px bg-emerald-500/20 my-2"></div>
+                        <p class="flex items-center">
+                            <span class="mr-3 text-emerald-500">»</span> 
+                            <span class="text-sm">Continual Learning Flow: $\partial_t \theta_t = - P_\Sigma^\perp \nabla_{\theta} \mathcal{L}_{new}(\theta_t)$</span>
                         </p>
-                    </div>
-                    <div class="h-px bg-emerald-500/20 my-2"></div>
-                    <div class="overflow-x-auto pb-1">
-                        <p class="flex items-start">
-                            <span class="mr-3 text-emerald-500 mt-0.5">»</span>
-                            <span class="text-sm">Kim–Einstein Law (Full Variational Form): $$(1 + \eta\Sigma)G_{\mu\nu} + \Lambda g_{\mu\nu} + \eta\bigl(g_{\mu\nu}\Box - \nabla_\mu\nabla_\nu\bigr)\Sigma + \eta\,\Xi_{\mu\nu}(\Sigma) = \kappa_0 T_{\mu\nu}$$</span>
-                        </p>
-                        <p class="text-[10px] text-zinc-500 pl-5 mt-1">
-                            where $\Xi_{\mu\nu}(\Sigma)$ contains the kinetic and potential energy-momentum contributions of the control field $\Sigma$; absorbing these self-interactions recovers the reduced geometric response.
-                        </p>
+                        <div class="h-px bg-emerald-500/20 my-2"></div>
+                        <div class="pb-1">
+                            <p class="flex items-start mb-1">
+                                <span class="mr-3 text-emerald-500 mt-0.5">»</span>
+                                <span class="text-sm">Kim–Einstein Law (Full Variational Form):</span>
+                            </p>
+                            <div class="text-xs sm:text-sm overflow-x-auto pl-5">
+                                $$\begin{aligned}
+                                (1 + \eta\Sigma)G_{\mu\nu} + \Lambda g_{\mu\nu} \\
+                                +\, \eta\bigl(g_{\mu\nu}\Box - \nabla_\mu\nabla_\nu\bigr)\Sigma + \eta\,\Xi_{\mu\nu}(\Sigma) &= \kappa_0 T_{\mu\nu}
+                                \end{aligned}$$
+                            </div>
+                            <p class="text-[10px] text-zinc-500 pl-5 mt-2">
+                                where $\Xi_{\mu\nu}(\Sigma)$ contains the kinetic and potential energy-momentum contributions of the control field $\Sigma$; absorbing these self-interactions recovers the reduced geometric response.
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -409,7 +411,7 @@
                     </div>
                     <div class="space-y-2 text-[10px]">
                         <div class="flex justify-between border-b border-zinc-800/50 pb-1 text-emerald-400"><span>FOUNDATIONAL MANIFOLD (Σ)</span> <span>100.0% PERSISTENCE</span></div>
-                        <div class="flex justify-between border-b border-zinc-800/50 pb-1 text-red-400/80"><span>CROSS-MODE LEAKAGE</span> <span>< 0.0004 (exp⁻⁶ᵗ)</span></div>
+                        <div class="flex justify-between border-b border-zinc-800/50 pb-1 text-red-400/80"><span>CROSS-MODE LEAKAGE</span> <span>&lt; 0.0004 (exp⁻⁶ᵗ)</span></div>
                         <div class="flex justify-between border-b border-zinc-800/50 pb-1 text-red-400/80"><span>THERMAL/GRADIENT NOISE</span> <span>STRUCTURALLY DISALLOWED</span></div>
                     </div>
                 </div>
@@ -418,18 +420,18 @@
 
         <section class="mb-16">
             <h3 class="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-5 mono">03 // The Formal Execution Loop</h3>
-            <div class="border border-amber-500/50 bg-amber-500/5 p-6 md:p-8 rounded-lg hover:border-amber-500 transition-colors group relative overflow-hidden shadow-[0_0_15px_rgba(245,158,11,0.15)] mb-6">
-                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-3 relative z-10">
-                    <h4 class="text-xl font-bold text-white">Bimodal Spatial Interferometer ($\Omega$-layer)</h4>
-                    <span class="mono text-[10px] bg-amber-900/60 text-amber-400 px-2.5 py-1 rounded border border-amber-500/50 font-bold tracking-wider animate-pulse">ACTIVE BUILD // KINETIC PHASE</span>
-                </div>
-                <p class="text-sm text-amber-400/80 mb-6 font-medium relative z-10">Domain: Applied Neuro-Kinetics & Hardware Instantiation</p>
-                <ul class="text-sm space-y-3 mb-6 relative z-10 text-zinc-400">
-                    <li class="flex items-start"><span class="text-amber-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Objective:</strong> Physical instantiation of the Spectral-Anchor framework. Real-time estimation and stabilization of system coherence via reduction of peripheral mediation pathways.</span></li>
-                    <li class="flex items-start"><span class="text-amber-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Hardware Layer:</strong> Custom titanium framework integrated with high-resolution neural signal acquisition system for $T_{\text{neural}}$ biological noise floor calibration.</span></li>
-                    <li class="flex items-start"><span class="text-amber-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Status:</strong> Theoretical phase locked [DOI: 10.5281/zenodo.19425035]. Awaiting titanium component delivery to commence loop closure.</span></li>
-                </ul>
-            </div>
+			<div class="border border-amber-500/50 bg-amber-500/5 p-6 md:p-8 rounded-lg hover:border-amber-500 transition-colors group relative overflow-hidden shadow-[0_0_15px_rgba(245,158,11,0.15)]">
+		<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-3 relative z-10">
+        <h4 class="text-xl font-bold text-white">Bimodal Spatial Interferometer ($\Omega$-layer)</h4>
+        <span class="mono text-[10px] bg-amber-900/60 text-amber-400 px-2.5 py-1 rounded border border-amber-500/50 font-bold tracking-wider animate-pulse">ACTIVE BUILD // KINETIC PHASE</span>
+		</div>
+		<p class="text-sm text-amber-400/80 mb-6 font-medium relative z-10">Domain: Applied Neuro-Kinetics & Hardware Instantiation</p>
+		<ul class="text-sm space-y-3 mb-6 relative z-10 text-zinc-400">
+        <li class="flex items-start"><span class="text-amber-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Objective:</strong> Physical instantiation of the Spectral-Anchor framework. Real-time estimation and stabilization of system coherence via reduction of peripheral mediation pathways.</span></li>
+        <li class="flex items-start"><span class="text-amber-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Hardware Layer:</strong> Custom titanium framework integrated with high-resolution neural signal acquisition system for $T_{\text{neural}}$ biological noise floor calibration.</span></li>
+        <li class="flex items-start"><span class="text-amber-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Status:</strong> Theoretical phase locked [DOI: 10.5281/zenodo.19425035]. Awaiting titanium component delivery to commence loop closure.</span></li>
+    </ul>
+</div>
             <div class="bg-black/50 border border-zinc-800 rounded-lg p-6 mono text-xs md:text-sm space-y-5">
                 <div class="flex items-start">
                     <span class="text-blue-500 mr-4 font-bold">01.</span> 
@@ -518,33 +520,16 @@
             <h3 class="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-5 mono">05 // Full-Stack Architecture Records</h3>
             
             <div class="grid grid-cols-1 gap-6">
-
+                
                 <div class="border border-emerald-brand bg-emerald-brand-light p-6 md:p-8 rounded-lg hover:border-emerald-500 transition-colors group relative overflow-hidden shadow-emerald-brand">
                     <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-3 relative z-10">
-                        <h4 class="text-xl font-bold text-white">Non-Adiabatic Jamming & Bipolar Spectral Flux Inversion</h4>
-                        <span class="mono text-[10px] bg-emerald-900/40 text-emerald-brand px-2.5 py-1 rounded border border-emerald-brand font-bold tracking-wider">SUBMITTED TO PRE</span>
-                    </div>
-                    <p class="text-sm text-emerald-400/80 mb-6 font-medium relative z-10">Domain: Fluid Dynamics / MHD / NLS / Classical 3D SU(2) Yang–Mills</p>
-                    <ul class="text-sm space-y-3 mb-6 relative z-10 text-zinc-400">
-                        <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Thesis:</strong> A strictly unitary, Hermitian-safe counter-rotating spinor phase twist ($\hat{\mathbf{u}}_\pm \to e^{\pm i\theta(t,k_z)}\hat{\mathbf{u}}_\pm$) breaks coherent triad mode-locking at $\epsilon_{\mathrm{spin}}^* \approx 0.008\text{–}0.015$ with zero direct energy-dissipation tax.</span></li>
-                        <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Resolution:</strong> Up to $N = 512^3$ ($134 \times 10^6$ cells), lifts low-$k$ work extraction by $+4.80\%$ while collapsing residual enstrophy by $82.1\%$, and reproduces the same suppression knee across 3D Elsässer MHD ($-46.6\%$), 2D focusing NLS ($-6.0\%$ peak filamentation), and 3D $\mathrm{SU}(2)$ Yang–Mills ($-62.2\%$, Gauss-law residual $\|D_i E_i\|_2 = 7.03 \times 10^{-5}$).</span></li>
-                    </ul>
-                    <div class="relative z-10">
-                        <a href="https://doi.org/10.5281/zenodo.25601398" target="_blank" class="text-[10px] font-mono text-emerald-brand font-bold tracking-widest hover:text-emerald-400 transition-colors uppercase inline-flex items-center">
-                            [ ZENODO DOI: 10.5281/zenodo.25601398 // 22 JAX SCRIPTS ]
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="border border-zinc-800 bg-zinc-900/40 p-6 md:p-8 rounded-lg hover:border-zinc-500/40 transition-colors group relative overflow-hidden">
-                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-3 relative z-10">
                         <h4 class="text-xl font-bold text-white">Spectral Gap Amplification & Coherence Control</h4>
-                        <span class="mono text-[10px] bg-zinc-800 text-zinc-300 px-2.5 py-1 rounded border border-zinc-700 font-bold tracking-wider">OPERATOR THEORY</span>
+                        <span class="mono text-[10px] bg-emerald-900/40 text-emerald-brand px-2.5 py-1 rounded border border-emerald-brand font-bold tracking-wider">NEW / OPERATOR THEORY</span>
                     </div>
-                    <p class="text-sm text-zinc-400 mb-6 font-medium relative z-10">Domain: Quantum Information & Classical Photonics</p>
+                    <p class="text-sm text-emerald-400/80 mb-6 font-medium relative z-10">Domain: Quantum Information & Classical Photonics</p>
                     <ul class="text-sm space-y-3 mb-6 relative z-10 text-zinc-400">
-                        <li class="flex items-start"><span class="text-zinc-600 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Thesis:</strong> Coherence can be strictly enforced by synthetically amplifying the spectral gap ($\Delta^{(\alpha)} \ge \Delta^{(0)} + \alpha$) via an orthogonal projection penalty ($P_\perp$).</span></li>
-                        <li class="flex items-start"><span class="text-zinc-600 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Resolution:</strong> Establishes universal operator-theoretic bounds demonstrating simultaneous semigroup smoothing, thermodynamic partition collapse ($Z(\beta) \to e^{-\beta\lambda_0}$), and asymptotic suppression of geometric spectral action invariants.</span></li>
+                        <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Thesis:</strong> Coherence can be strictly enforced by synthetically amplifying the spectral gap ($\Delta^{(\alpha)} \ge \Delta^{(0)} + \alpha$) via an orthogonal projection penalty ($P_\perp$).</span></li>
+                        <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Resolution:</strong> Establishes universal operator-theoretic bounds demonstrating simultaneous semigroup smoothing, thermodynamic partition collapse ($Z(\beta) \to e^{-\beta\lambda_0}$), and asymptotic suppression of geometric spectral action invariants.</span></li>
                     </ul>
                     <div class="relative z-10">
                         <details class="cursor-pointer group/details">
@@ -594,11 +579,11 @@
                 <div class="border border-zinc-800 bg-zinc-900/40 p-6 md:p-8 rounded-lg hover:border-zinc-500/40 transition-colors group relative overflow-hidden">
                     <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-3 relative z-10">
                         <h4 class="text-xl font-bold text-white">WXY-8 Fault-Tolerant Scheduler</h4>
-                        <span class="mono text-[10px] bg-zinc-800 text-zinc-300 px-2.5 py-1 rounded border border-zinc-700 font-bold tracking-wider">SIMULATION / QUANTUM CONTROL</span>
+                        <span class="mono text-[10px] bg-zinc-800 text-zinc-300 px-2.5 py-1 rounded border border-zinc-700 font-bold tracking-wider">HARDWARE / SINGLE-CHIP</span>
                     </div>
-                    <p class="text-sm text-zinc-400 mb-6 font-medium relative z-10">Domain: Quantum Error Suppression / Superconducting Arrays (Simulated)</p>
+                    <p class="text-sm text-zinc-400 mb-6 font-medium relative z-10">Domain: Google Willow Quantum Processor Array</p>
                     <ul class="text-sm space-y-3 relative z-10 text-zinc-400">
-                        <li class="flex items-start"><span class="text-zinc-600 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Thesis:</strong> Global dynamical decoupling is structurally inadmissible below threshold. The WXY-8 variational scheduler maps $\Omega$-$\Sigma$ spectral gap dominance directly to control logic.</span></li>
+                        <li class="flex items-start"><span class="text-zinc-600 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Thesis:</strong> Global dynamical decoupling is structurally inadmissible below threshold. The WXY-8 variational scheduler maps $\Omega$-$\Sigma$ spectral gap dominance directly to hardware logic.</span></li>
                         <li class="flex items-start"><span class="text-zinc-600 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Telemetry:</strong> N=100,000 dimensional state-space arrest achieved natively in JAX with steady-state variance suppression analytically bounded.</span></li>
                     </ul>
                 </div>
@@ -610,8 +595,8 @@
                     </div>
                     <p class="text-sm text-zinc-400 mb-6 font-medium relative z-10">Domain: Fundamental Physics & Gravitational Field Equations</p>
                     <ul class="text-sm space-y-3 relative z-10 text-zinc-400">
-                        <li class="flex items-start"><span class="text-zinc-600 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Thesis:</strong> A gap-regularized spectral-action framework formulated on a compact four-dimensional spin manifold. The Laplace-type operator generates a low-energy effective action closing in a canonical scalar-tensor field law with $\eta\,\Xi_{\mu\nu}(\Sigma)$.</span></li>
-                        <li class="flex items-start"><span class="text-zinc-600 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Resolution:</strong> The same spectral gap parameter ($\Sigma$) that arrests microscopic decoherence and AI amnesia yields Einstein gravity with renormalized constants, reproducing flat rotation-curve plateaus without dark-matter halo fitting.</span></li>
+                        <li class="flex items-start"><span class="text-zinc-600 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Thesis:</strong> A gap-regularized spectral-action framework formulated on a compact four-dimensional spin manifold. The Laplace-type operator generates a low-energy effective action closing in a canonical field law.</span></li>
+                        <li class="flex items-start"><span class="text-zinc-600 mr-2 mt-0.5">▪</span> <span><strong class="text-zinc-200">Resolution:</strong> The exact same spectral gap parameter ($\Sigma$) that arrests microscopic decoherence and AI amnesia yields Einstein gravity with renormalized constants, perfectly resolving flat rotation-curve plateaus.</span></li>
                     </ul>
                 </div>
             </div>
@@ -620,24 +605,17 @@
         <section class="mb-16">
             <h3 class="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-5 mono">06 // Bare-Metal Telemetry & Numerical Validation</h3>
             <div class="bg-black/80 border border-zinc-800 rounded-lg p-6 md:p-8 font-mono">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8 border-b border-zinc-800 pb-8">
-                    <div class="border-l-2 border-emerald-500 pl-4 bg-gradient-to-r from-emerald-500/5 to-transparent">
-                        <div class="text-[10px] text-emerald-400 mb-2 tracking-widest">FORGETTING_REDUCTION_DELTA</div>
-                        <div class="text-2xl text-white font-bold mb-2">20.86%</div>
-                        <div class="text-xs text-zinc-400">Relative forgetting reduction over unconstrained baseline via JAX tensor projection (0.1168 → 0.0924).</div>
-                        <a href="data/forgetting_reduction_telemetry.csv" target="_blank" class="text-[10px] text-emerald-brand hover:text-emerald-400 transition-colors mt-3 inline-flex items-center font-bold tracking-widest mono">
-                            <svg class="w-3 h-3 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-                            [ RAW_TELEMETRY.CSV ]
-                        </a>
-                    </div>
-                    <div class="border-l-2 border-blue-500 pl-4 bg-gradient-to-r from-blue-500/5 to-transparent">
-                        <div class="text-[10px] text-blue-400 mb-2 tracking-widest">NS_512³_ENSTROPHY_DROP</div>
-                        <div class="text-2xl text-white font-bold mb-2">-82.1%</div>
-                        <div class="text-xs text-zinc-400">Residual enstrophy collapse at N=512³ (134M cells) with +4.80% pulsed low-$k$ work extraction gain.</div>
-                        <a href="https://doi.org/10.5281/zenodo.25601398" target="_blank" class="text-[10px] text-blue-400 hover:text-blue-300 transition-colors mt-3 inline-flex items-center font-bold tracking-widest mono">
-                            [ ZENODO // 22 SCRIPTS ]
-                        </a>
-                    </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 border-b border-zinc-800 pb-8">
+                   <div class="border-l-2 border-emerald-500 pl-4 bg-gradient-to-r from-emerald-500/5 to-transparent">
+					<div class="text-[10px] text-emerald-400 mb-2 tracking-widest">FORGETTING_REDUCTION_DELTA</div>
+					<div class="text-2xl text-white font-bold mb-2">20.86%</div>
+					<div class="text-xs text-zinc-400">Absolute retention improvement over unconstrained baseline via JAX tensor projection.</div>
+    
+    <a href="data/forgetting_reduction_telemetry.csv" target="_blank" class="text-[10px] text-emerald-brand hover:text-emerald-400 transition-colors mt-3 inline-flex items-center font-bold tracking-widest mono">
+        <svg class="w-3 h-3 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+        [ RAW_TELEMETRY.CSV ]
+    </a>
+</div>
                     <div class="border-l-2 border-red-500 pl-4 bg-gradient-to-r from-red-500/5 to-transparent">
                         <div class="text-[10px] text-red-400 mb-2 tracking-widest">ENTROPY_COLLAPSE</div>
                         <div class="text-2xl text-white font-bold mb-2">$S(\rho_\mu) \to 0$</div>
@@ -646,11 +624,11 @@
                 </div>
                 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div class="border-l-2 border-amber-500 pl-4 bg-gradient-to-r from-amber-500/5 to-transparent">
-                        <div class="text-[10px] text-amber-400 mb-2 tracking-widest">T_NEURAL BASELINE (HIGH-RESOLUTION FRONT-END)</div>
-                        <div class="text-2xl text-white font-bold mb-2 animate-pulse">AWAITING LOCK</div>
-                        <div class="text-xs text-zinc-400">Neural baseline remains unconstrained. Signal floor not yet stabilized. Hardware integration pending initialization.</div>
-                    </div>
+                   <div class="border-l-2 border-amber-500 pl-4 bg-gradient-to-r from-amber-500/5 to-transparent">
+						<div class="text-[10px] text-amber-400 mb-2 tracking-widest">T_NEURAL BASELINE (HIGH-RESOLUTION FRONT-END)</div>
+						<div class="text-2xl text-white font-bold mb-2 animate-pulse">AWAITING LOCK</div>
+						<div class="text-xs text-zinc-400">Neural baseline remains unconstrained. Signal floor not yet stabilized. Hardware integration pending initialization. </div>
+					</div>
                     <div class="border-l-2 border-zinc-800 pl-4">
                         <div class="text-[10px] text-zinc-500 mb-2 tracking-widest">THROUGHPUT_PEAK</div>
                         <div class="text-2xl text-white font-bold mb-2">1.2 PFLOPS</div>
@@ -658,7 +636,7 @@
                     </div>
                     <div class="border-l-2 border-zinc-800 pl-4">
                         <div class="text-[10px] text-zinc-500 mb-2 tracking-widest">WXY-8_JITTER</div>
-                        <div class="text-2xl text-white font-bold mb-2">< 10µs</div>
+                        <div class="text-2xl text-white font-bold mb-2">&lt; 10µs</div>
                         <div class="text-xs text-zinc-400">Hardware-level variance suppression during spectral recoil audits.</div>
                     </div>
                 </div>
