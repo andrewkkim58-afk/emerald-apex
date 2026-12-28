@@ -181,6 +181,20 @@
                     </h3>
 
                     <div class="flex flex-col gap-3">
+						<a href="https://doi.org/10.5281/zenodo.25703305" target="_blank" class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-4 bg-black border-2 border-cyan-400/80 rounded text-[10px] sm:text-xs text-white hover:bg-cyan-950/40 transition-all mono font-bold shadow-[0_0_25px_rgba(34,211,238,0.25)] group">
+							<span class="flex items-center">
+								<span class="mr-3 text-cyan-400 text-lg">◉</span>
+								<span class="text-zinc-100 group-hover:text-white tracking-wide">PART XIX: CLOSED BI-LIQUID He / Ar / Xe LOOPS</span>
+								</span>
+								<span class="text-[9px] text-cyan-400 whitespace-nowrap">R²=1.000000 // DOI: 25703305</span>
+						</a>
+						<a href="https://doi.org/10.5281/zenodo.25703239" target="_blank" class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-4 bg-black border-2 border-cyan-400/80 rounded text-[10px] sm:text-xs text-white hover:bg-cyan-950/40 transition-all mono font-bold shadow-[0_0_25px_rgba(34,211,238,0.25)] group">
+							<span class="flex items-center">
+								<span class="mr-3 text-cyan-400 text-lg">◉</span>
+								<span class="text-zinc-100 group-hover:text-white tracking-wide">PART XVIII: COLLATZ CONJECTURE (3n+1) & PARITY DECOUPLING</span>
+								</span>
+								<span class="text-[9px] text-cyan-400 whitespace-nowrap">100k Conv. // DOI: 25703239</span>
+						</a>
 						<a href="https://doi.org/10.5281/zenodo.25701561" target="_blank" class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-4 bg-black border-2 border-cyan-400/80 rounded text-[10px] sm:text-xs text-white hover:bg-cyan-950/40 transition-all mono font-bold shadow-[0_0_25px_rgba(34,211,238,0.25)] group">
 							<span class="flex items-center">
 								<span class="mr-3 text-cyan-400 text-lg">◉</span>
@@ -691,10 +705,27 @@
                         <details class="cursor-pointer group/details">
                             <summary class="text-[10px] font-mono text-emerald-brand font-bold tracking-widest hover:text-emerald-400 transition-colors uppercase list-none flex items-center">
                                 <svg class="w-3 h-3 mr-2 transform group-open/details:rotate-90 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-                                [ VIEW BIBTEX CITATIONS (PARTS I–XVII, PDE AUDIT & COMPANION NOTE) ]
+                                [ VIEW BIBTEX CITATIONS (PARTS I–XIX, PDE AUDIT & COMPANION NOTE) ]
                             </summary>
                             <div class="mt-3 bg-black/60 border border-emerald-500/20 p-4 rounded text-xs mono text-emerald-300/70 overflow-x-auto space-y-4">
-<pre><code>@article{kim2026zerowork_measure_theory,
+<pre><code>@article{kim2026zerowork_noble_gas_loops,
+  title={Zero-Work U(1) Floquet Decoupling: Closed Bi-Liquid Helium, Argon, and Xenon Loops},
+  author={Kim, Andrew},
+  journal={Emerald Research Group / Zenodo},
+  year={2026},
+  doi={10.5281/zenodo.25703305},
+  url={https://doi.org/10.5281/zenodo.25703305}
+}
+
+@article{kim2026zerowork_collatz,
+  title={Zero-Work U(1) Floquet Decoupling: The Collatz Conjecture (3n+1), 2-Adic Drift, and Even-Odd Parity Suppression},
+  author={Kim, Andrew},
+  journal={Emerald Research Group / Zenodo},
+  year={2026},
+  doi={10.5281/zenodo.25703239},
+  url={https://doi.org/10.5281/zenodo.25703239}
+}
+@article{kim2026zerowork_measure_theory,
   title={Zero-Work U(1) Floquet Decoupling: Measure Theory, Haar Preservation, and Discrete Spectral Mass Transport},
   author={Kim, Andrew},
   journal={Emerald Research Group / Zenodo},
@@ -924,6 +955,16 @@
             <div class="bg-black/80 border border-zinc-800 rounded-lg p-6 md:p-8 font-mono">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 border-b border-zinc-800 pb-8">
 					<div class="border-l-2 border-cyan-500 pl-4 bg-gradient-to-r from-cyan-500/5 to-transparent">
+						<div class="text-[10px] text-cyan-400 mb-2 tracking-widest">NOBLE_GAS_BI_LOOPS</div>
+						<div class="text-2xl text-white font-bold mb-2">Xe = 0.00005</div>
+						<div class="text-xs text-zinc-400">He/Ar/Xe cascade ($R^2\ge 0.999997$); dual zero suppression at $j_{0,1}, j_{0,2}$.</div>
+					</div>
+					<div class="border-l-2 border-cyan-500 pl-4 bg-gradient-to-r from-cyan-500/5 to-transparent">
+						<div class="text-[10px] text-cyan-400 mb-2 tracking-widest">COLLATZ_PARITY_3N1</div>
+						<div class="text-2xl text-white font-bold mb-2">Drift = -0.40358</div>
+						<div class="text-xs text-zinc-400">100k trajectories to $4\to 2\to 1$; parity $R^2=0.999997$; $g_{\mathrm{eff}}/g(j_{0,2})=0.00023$.</div>
+					</div>
+					<div class="border-l-2 border-cyan-500 pl-4 bg-gradient-to-r from-cyan-500/5 to-transparent">
 						<div class="text-[10px] text-cyan-400 mb-2 tracking-widest">MEASURE_HAAR_TV_Z</div>
 						<div class="text-2xl text-white font-bold mb-2">TV = 1.00000</div>
 						<div class="text-xs text-zinc-400">Jacobian err $5.77\times 10^{-15}$; $\|U^\dagger U-I\|_\infty=7.55\times 10^{-15}$; $\lambda(\{j_{0,k}\})=0$.</div>
@@ -947,7 +988,7 @@
 						<div class="text-[10px] text-cyan-400 mb-2 tracking-widest">STAR_DIM4_ICE_XVIII</div>
 						<div class="text-2xl text-white font-bold mb-2">g_eff/g = 0.00001</div>
 						<div class="text-xs text-zinc-400">Stellar depth ($\tau=2$, $R^2=1.000000$); dimension-blind collapse ($d=1\text{--}4$); 2000°C Ice XVIII H⁺ freeze.</div>
-<					/div>
+<					<div>
 					<div class="border-l-2 border-cyan-500 pl-4 bg-gradient-to-r from-cyan-500/5 to-transparent">
 						<div class="text-[10px] text-cyan-400 mb-2 tracking-widest">PRECALC_INDUCTANCE_SCOPE</div>
 						<div class="text-2xl text-white font-bold mb-2">max|a₂|² = 0.00144</div>
@@ -1034,7 +1075,7 @@
                         <div class="text-xs text-zinc-400">Neural baseline remains unconstrained. Signal floor not yet stabilized. Hardware integration pending initialization.</div>
                     </div>
                     <div class="border-l-2 border-zinc-800 pl-4">
-                        <div class="text-[10px] text-zinc-500 mb-2 tracking-widest">3BODY_ZPK_SUPPRESSION</div>
+                        <div class="text-[10px] text-zinc-500 mb-2 tracking-widest">3BODY_ZPK_SUPP</div>
                         <div class="text-2xl text-white font-bold mb-2">35.5×</div>
                         <div class="text-xs text-zinc-400">Adaptive-RK4 verified close-encounter reduction at secondary tongue (15.0, 2.20).</div>
                     </div>
